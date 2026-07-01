@@ -1,0 +1,196 @@
+canonical_identifier: bkk:krp/KR6j0697/X/v1
+canonical_location: https://kanripo.org/bkk/KR6j0697/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經合轍
+  identifiers:
+    krp: KR6j0697
+    cbeta: X14n0289
+    cbeta_old_id: X14n0289
+    authorityid: CA0001968
+    json_key: X0289
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X14/X14n0289.xml
+    old_id: X14n0289
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0697_000-X.yaml, hash: 'sha256:d3e5ff17f8c9f1ba7f0e8773e11038fcc767708928407d77d477516d0737e44e'}
+  - {seq: 1, filename: KR6j0697_001-X.yaml, hash: 'sha256:ec04b9bbb88e92ecb1f126a8cbba6685dac01a5ee86347eddf50eb3f328d41fc'}
+  - {seq: 2, filename: KR6j0697_002-X.yaml, hash: 'sha256:e6692afe973dddf349f5973b6437d806fc29367c5d54a40ab85e9ecd5693c6bf'}
+  - {seq: 3, filename: KR6j0697_003-X.yaml, hash: 'sha256:44b079e030100f46f6a9855af3deeb941719c7a182d959dad1da3bb72dea8ece'}
+  - {seq: 4, filename: KR6j0697_004-X.yaml, hash: 'sha256:2b102dbbd50fdc2cbb2e29b2e8afb52d414690ad7580fbc2121904a40df0d9f3'}
+  - {seq: 5, filename: KR6j0697_005-X.yaml, hash: 'sha256:d91e4c696e3c39420505f6bc3be7c39fc59e682b90b188d92c182c48bfcc0d2d'}
+  - {seq: 6, filename: KR6j0697_006-X.yaml, hash: 'sha256:6de8234b1e32b4d5d4c2b38cca1e00641bbc8e089a8cb5451ede1cddb760f3ab'}
+  - {seq: 7, filename: KR6j0697_007-X.yaml, hash: 'sha256:b2c315644950cbb55a0397e445f0482aea649f5e5ec39fa2a39c6e8ce3fe906d'}
+  - {seq: 8, filename: KR6j0697_008-X.yaml, hash: 'sha256:da08ca68ae1809dfc80b16545f721620844a6ad77efd4529ee071ef451186f9a'}
+  - {seq: 9, filename: KR6j0697_009-X.yaml, hash: 'sha256:9b87cc052e7714b664d3513d4e82ab895af12596261b632852a85aff4c8ab830'}
+  - {seq: 10, filename: KR6j0697_010-X.yaml, hash: 'sha256:efb4cfc09a1979934062af0659c044d014e7ce3850128443c91e008dd5bbcfc1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0697_000-X.markers.yaml, hash: 'sha256:e896448aca81b659b7cdae63f11556b4412745bd6ba969733c3f45f5ce2ec7d7'}
+  - {seq: 1, role: markers, filename: assets/KR6j0697_001-X.markers.yaml, hash: 'sha256:eb32fe0f91bf7a66163d3a0fdb47293c8286ac11ba8838b79de1ca01438578c0'}
+  - {seq: 2, role: markers, filename: assets/KR6j0697_002-X.markers.yaml, hash: 'sha256:4fd5dffd05ffa0b16ecd3a40f0f0f71ffb44cbb68fd4a687c704cf90d251c3e7'}
+  - {seq: 3, role: markers, filename: assets/KR6j0697_003-X.markers.yaml, hash: 'sha256:9c18263694ec9db89e776bc18f7e0b9914eb1c69a0986e20d2a061a3eb997189'}
+  - {seq: 4, role: markers, filename: assets/KR6j0697_004-X.markers.yaml, hash: 'sha256:e11a779d25e2cf8a65ac468903079ad52801af254d4b60bf0ad2cde775044819'}
+  - {seq: 5, role: markers, filename: assets/KR6j0697_005-X.markers.yaml, hash: 'sha256:b9ec789941dfee90d3821b6eeeb861ef7b0d9093dca19c4f0e8a62ac7c328343'}
+  - {seq: 6, role: markers, filename: assets/KR6j0697_006-X.markers.yaml, hash: 'sha256:156d819915af2afda06b1937ab191f3ee8c4c97a59599b0a76486db7beb10b6e'}
+  - {seq: 7, role: markers, filename: assets/KR6j0697_007-X.markers.yaml, hash: 'sha256:ef072720f9e9a4cdeb27fd81ac108e5b73beb4c8fea88a7da34737670851bb5d'}
+  - {seq: 8, role: markers, filename: assets/KR6j0697_008-X.markers.yaml, hash: 'sha256:66beb1e7a972005a60e3e7e2ac193bc5df46fd807e057271e2db2ec1beb10412'}
+  - {seq: 9, role: markers, filename: assets/KR6j0697_009-X.markers.yaml, hash: 'sha256:dfb326fd9b59b9c8abc494ae6c58715044713aaf9ae1554472de8a1f0e05118d'}
+  - {seq: 10, role: markers, filename: assets/KR6j0697_010-X.markers.yaml, hash: 'sha256:ab697ac7f0c853cd56f0507bcd3c133c7791cc0411ff459b7643152d39fa9183'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6j0697_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 289-A 楞伽楞嚴合轍小引
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0697_X_000-mulu-2
+    span:
+    - front
+    - 414
+    - 414
+  label: No. 289-B 楞嚴合轍自序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0697_X_000-mulu-3
+    span:
+    - front
+    - 1430
+    - 1430
+  label: 楞嚴經合轍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0697_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 25047
+  label: '大佛頂如來密因修證了義諸菩薩
+
+    萬行首楞嚴經合轍卷第一'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0697_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 27697
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合轍卷第二'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0697_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 20549
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合轍卷第三'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6j0697_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 27932
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合轍卷第四'
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6j0697_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 15984
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合轍卷第五'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6j0697_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 20060
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合轍卷第六'
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6j0697_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 17171
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合轍卷第七'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6j0697_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 37935
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合轍卷第八'
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6j0697_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 24470
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合轍卷第九'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0697_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 18186
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合轍卷第十'
+  type: juan
+  level: 1
+hash: sha256:ae282c37323e99406b0745cc33563596df09e777bd85426ad03a2e5db4d5a130
