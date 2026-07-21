@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6j0697_000.yaml, hash: 'sha256:915b78f2b56791158416884c5efbfe402fdf4339ad4ed936dfc2506cd4b4e408'}
+  - {seq: 0, filename: KR6j0697_000.yaml, hash: 'sha256:3f95b3a58c6010364b0381fb4752f379e80cef6ccd6954ef2a3ed2a032f8bb86'}
   - {seq: 1, filename: KR6j0697_001.yaml, hash: 'sha256:e4020081fbef99d5baf85f56762ca7b61b6333ed1f6344ab7b3cbbb1231f5022'}
   - {seq: 2, filename: KR6j0697_002.yaml, hash: 'sha256:e32ceede419be083c1b05700c34b7d4682d5c274299ff0184a64a7d704a7c700'}
   - {seq: 3, filename: KR6j0697_003.yaml, hash: 'sha256:218de9f0e5bc38648d9e5d4f71bc75947b4651a0353b2d7c3252821f4ecc6a83'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 9, filename: KR6j0697_009.yaml, hash: 'sha256:cb0148a59bf5ab961b408ed01354ec468b11c979efe0efaf14a28a2a6b4f0205'}
   - {seq: 10, filename: KR6j0697_010.yaml, hash: 'sha256:3e325a963c6937cb523c55976d46032532a13cb6789088aaf97e49bef4870ea9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0697_000.markers.yaml, hash: 'sha256:b41a6eaa348221209987905c46310a6e1278cab3699064035603e2c3231f61f1'}
+  - {seq: 0, role: markers, filename: assets/KR6j0697_000.markers.yaml, hash: 'sha256:53184bc98021151dab6bd1ed49e5117ab90c5a337459cdc992766bb799657914'}
   - {seq: 1, role: markers, filename: assets/KR6j0697_001.markers.yaml, hash: 'sha256:e0d0df327eee34824e589738c1d3f864179b9e1fea89cd4f07c9a613ed994985'}
   - {seq: 2, role: markers, filename: assets/KR6j0697_002.markers.yaml, hash: 'sha256:823902b2c7c944a46644ede77dc62d54d8b35ed6013bc5e40e131c0cbc2e8fce'}
   - {seq: 3, role: markers, filename: assets/KR6j0697_003.markers.yaml, hash: 'sha256:86d57b8caceaee84bd68c249339b25b90176c1ef602e11f28221268d96993d87'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0697_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 289-A 楞伽楞嚴合轍小引
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0697_X_000-mulu-2
     span:
-    - front
+    - body
     - 414
     - 414
   label: No. 289-B 楞嚴合轍自序
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0697_X_000-mulu-3
     span:
-    - front
+    - body
     - 1430
     - 1430
   label: 楞嚴經合轍
@@ -195,7 +195,7 @@ table_of_contents:
     合轍卷第十'
   type: juan
   level: 1
-hash: sha256:57394d92f5d06e7bd82398404884b9bdd04ca55ac1efd1c5105e84e59c80df32
+hash: sha256:a37d7a3527e4b37d00ef8c618886358714e96bdb966d2be5af7e498b127c99ab
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
